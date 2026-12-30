@@ -1,0 +1,20 @@
+{
+  "branch": "dev",
+  "selection": [
+    "negative_insulin"
+  ],
+  "installed": [
+    {
+      "name": "negative_insulin",
+      "file": "negative_insulin/dev_negative_insulin.patch",
+      "provides": [
+        "negative_insulin"
+      ]
+    }
+  ],
+  "files": [
+    "patches/lnl-01-negative_insulin.patch"
+  ],
+  "builder_commit": "aac460b5706711d30f29b9fe3e79d72415fd59aa",
+  "patch_commit": "85090127384fc8eb8959b6484c3b6475e2cabf35"
+}
