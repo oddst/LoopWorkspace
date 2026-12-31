@@ -1,0 +1,110 @@
+{
+  "branch": "main",
+  "selection": [
+    "future_carbs_4h",
+    "now_line",
+    "lnl_icon",
+    "watch_title",
+    "2hlollipop",
+    "meal_days",
+    "cgm_sensor_notes",
+    "profiles",
+    "basal_lock",
+    "negative_insulin",
+    "remote_carb_edit"
+  ],
+  "installed": [
+    {
+      "name": "future_carbs_4h",
+      "file": "future_carbs_4h/future_carbs_4h.patch",
+      "provides": [
+        "future_carbs_4h"
+      ]
+    },
+    {
+      "name": "now_line",
+      "file": "now_line/now_line.patch",
+      "provides": [
+        "now_line"
+      ]
+    },
+    {
+      "name": "lnl_icon",
+      "file": "lnl_icon/lnl_icon.patch",
+      "provides": [
+        "lnl_icon"
+      ]
+    },
+    {
+      "name": "watch_title",
+      "file": "watch_title/watch_title.patch",
+      "provides": [
+        "watch_title"
+      ]
+    },
+    {
+      "name": "2hlollipop",
+      "file": "2hlollipop/2hlollipop.patch",
+      "provides": [
+        "2hlollipop"
+      ]
+    },
+    {
+      "name": "meal_days",
+      "file": "meal_days/meal_days.patch",
+      "provides": [
+        "meal_days"
+      ]
+    },
+    {
+      "name": "cgm_sensor_notes",
+      "file": "cgm_sensor_notes/cgm_sensor_notes.patch",
+      "provides": [
+        "cgm_sensor_notes"
+      ]
+    },
+    {
+      "name": "profiles",
+      "file": "profiles/profiles.patch",
+      "provides": [
+        "profiles"
+      ]
+    },
+    {
+      "name": "basal_lock",
+      "file": "basal_lock/basal_lock.patch",
+      "provides": [
+        "basal_lock"
+      ]
+    },
+    {
+      "name": "negative_insulin",
+      "file": "negative_insulin/main380_negative_insulin.patch",
+      "provides": [
+        "negative_insulin"
+      ]
+    },
+    {
+      "name": "remote_carb_edit",
+      "file": "remote_carb_edit/remote_carb_edit.patch",
+      "provides": [
+        "remote_carb_edit"
+      ]
+    }
+  ],
+  "files": [
+    "patches/lnl-01-future_carbs_4h.patch",
+    "patches/lnl-02-now_line.patch",
+    "patches/lnl-03-lnl_icon.patch",
+    "patches/lnl-04-watch_title.patch",
+    "patches/lnl-05-2hlollipop.patch",
+    "patches/lnl-06-meal_days.patch",
+    "patches/lnl-07-cgm_sensor_notes.patch",
+    "patches/lnl-08-profiles.patch",
+    "patches/lnl-09-basal_lock.patch",
+    "patches/lnl-10-negative_insulin.patch",
+    "patches/lnl-11-remote_carb_edit.patch"
+  ],
+  "builder_commit": "aac460b5706711d30f29b9fe3e79d72415fd59aa",
+  "patch_commit": "85090127384fc8eb8959b6484c3b6475e2cabf35"
+}
